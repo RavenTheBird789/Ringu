@@ -43,7 +43,7 @@ Options
 Location estimation options
 
 ````bash
---lat              Your latitude (ex: from your phone's GPS). Overrides the IP lookup
+--lat              Your latitude (ex: from your devices GPS). Overrides the IP lookup
 --lon              Your longitude. Must be given together with --lat
 --no-location      Skip the IP geolocation lookup
 --bearing          Compass bearing in degrees (0 = N, 90 = E) toward the strongest signal
