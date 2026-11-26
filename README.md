@@ -1,7 +1,7 @@
 # Ringu
 Ring device detection tool — v1.3.0
 
-![Alt_text](images/Screenshot_20261102_121741_Termux.jpg)
+![Alt_text](images/Screenshot_20261126_125358_Termux.jpg)
 
 Requirements:
 * Ensure that the latest version of python is installed in your terminal (python 3.9+)
